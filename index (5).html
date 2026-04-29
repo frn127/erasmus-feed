@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Feed de noticias Erasmus+ del IES Aljada. Experiencias en tiempo real de nuestros alumnos en el extranjero."/>
+  <meta name="author" content="IES Aljada – Departamento de Informática"/>
+  <title>Erasmus+ | IES Aljada – Feed de Noticias</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+  <!-- ===== CABECERA PRINCIPAL ===== -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <div class="header-badge">
+        <span class="badge-dot"></span>
+        <span class="badge-text">Live</span>
+      </div>
+      <div class="header-title-block">
+        <p class="header-pretitle">IES Aljada · Programa Erasmus+</p>
+        <h1 class="header-title">Nuestros alumnos<br><em>en el mundo</em></h1>
+      </div>
+      <p class="header-subtitle">
+        Noticias en tiempo real de los alumnos del IES Aljada que realizan sus prácticas en Europa.
+      </p>
+    </div>
+    <div class="header-globe" aria-hidden="true">🌍</div>
+  </header>
+
+  <!-- ===== BARRA DE FILTROS ===== -->
+  <section class="filters-bar" aria-label="Filtros de contenido">
+    <div class="filters-inner">
+      <div class="filter-group">
+        <label for="filter-pais" class="filter-label">País</label>
+        <select id="filter-pais" class="filter-select" aria-label="Filtrar por país">
+          <option value="">Todos los países</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="filter-ciclo" class="filter-label">Ciclo</label>
+        <select id="filter-ciclo" class="filter-select" aria-label="Filtrar por ciclo">
+          <option value="">Todos los ciclos</option>
+        </select>
+      </div>
+      <div class="filter-group filter-group--search">
+        <label for="filter-search" class="filter-label">Buscar</label>
+        <input
+          type="search"
+          id="filter-search"
+          class="filter-search"
+          placeholder="Buscar por alumno, ciudad..."
+          aria-label="Buscar noticias"
+        />
+      </div>
+      <div class="filter-meta" id="filter-meta" aria-live="polite">
+        <!-- Número de resultados se inyecta aquí -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <main id="main-content" role="main">
+
+    <!-- Estado de carga -->
+    <div id="loading-state" class="loading-state" aria-label="Cargando noticias" role="status">
+      <div class="loading-spinner" aria-hidden="true"></div>
+      <p class="loading-text">Cargando noticias desde el feed RSS…</p>
+    </div>
+
+    <!-- Estado de error -->
+    <div id="error-state" class="error-state hidden" role="alert">
+      <p class="error-icon" aria-hidden="true">⚠️</p>
+      <p class="error-title">No se pudo cargar el feed</p>
+      <p class="error-desc" id="error-desc"></p>
+      <button class="btn-retry" id="btn-retry">Reintentar</button>
+    </div>
+
+    <!-- Noticia destacada (la más reciente) -->
+    <section id="featured-section" class="featured-section hidden" aria-label="Noticia destacada">
+      <p class="section-label">Última actualización</p>
+      <article id="featured-card" class="featured-card" tabindex="0">
+        <!-- Se rellena por JS -->
+      </article>
+    </section>
+
+    <!-- Grid de noticias -->
+    <section id="grid-section" class="grid-section" aria-label="Todas las noticias">
+      <p class="section-label" id="grid-label">Todas las noticias</p>
+      <div id="news-grid" class="news-grid" role="list">
+        <!-- Las tarjetas se inyectan aquí por JavaScript -->
+      </div>
+    </section>
+
+    <!-- Sin resultados -->
+    <div id="empty-state" class="empty-state hidden" role="status">
+      <p class="empty-icon" aria-hidden="true">🔍</p>
+      <p class="empty-title">Sin resultados</p>
+      <p class="empty-desc">Prueba con otros filtros o términos de búsqueda.</p>
+    </div>
+
+  </main>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <p class="footer-title">Erasmus+ Feed · IES Aljada</p>
+        <p class="footer-sub">Murcia, España</p>
+      </div>
+      <div class="footer-right">
+        <p class="footer-rss-label">
+          Feed RSS:
+          <a href="data/erasmus.xml" class="footer-link" target="_blank" rel="noopener">
+            erasmus.xml
+          </a>
+        </p>
+        <p class="footer-update" id="footer-update"></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de detalle -->
+  <dialog id="news-modal" class="news-modal" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal-close" id="modal-close" aria-label="Cerrar noticia">✕</button>
+    <div class="modal-inner" id="modal-inner">
+      <!-- Contenido del modal inyectado por JS -->
+    </div>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  ============================================================
+  Esquema XSD para el Feed RSS Erasmus+ – IES Aljada
+  Versión: 1.0
+  Autor: Equipo Erasmus Feed – IES Aljada
+  
+  Este esquema valida la estructura del archivo erasmus.xml.
+  Define los tipos de datos propios del namespace erasmus:
+  http://ies-aljada.edu.es/erasmus/ns/1.0/
+  ============================================================
+-->
+<xs:schema
+  xmlns:xs="http://www.w3.org/2001/XMLSchema"
+  xmlns:erasmus="http://ies-aljada.edu.es/erasmus/ns/1.0/"
+  targetNamespace="http://ies-aljada.edu.es/erasmus/ns/1.0/"
+  elementFormDefault="qualified"
+  attributeFormDefault="unqualified">
+
+  <!--
+    ==========================================================
+    TIPOS SIMPLES REUTILIZABLES
+    ==========================================================
+  -->
+
+  <!-- Valoración numérica del 1 al 5 (como puntuación de experiencia) -->
+  <xs:simpleType name="TipoValoracion">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="1"/>
+      <xs:maxInclusive value="5"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Número de semana de la estancia (entre 1 y 20) -->
+  <xs:simpleType name="TipoSemana">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="1"/>
+      <xs:maxInclusive value="20"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Nombre de alumno: mínimo 2 caracteres, máximo 120 -->
+  <xs:simpleType name="TipoNombreAlumno">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="2"/>
+      <xs:maxLength value="120"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Ciclos formativos permitidos -->
+  <xs:simpleType name="TipoCiclo">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="ASIR"/>
+      <xs:enumeration value="DAW"/>
+      <xs:enumeration value="DAM"/>
+      <xs:enumeration value="SMR"/>
+      <xs:enumeration value="CETI"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- País de destino: mínimo 2 caracteres -->
+  <xs:simpleType name="TipoPais">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="2"/>
+      <xs:maxLength value="80"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Ciudad: mínimo 2 caracteres -->
+  <xs:simpleType name="TipoCiudad">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="2"/>
+      <xs:maxLength value="80"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!--
+    ==========================================================
+    ELEMENTOS DEL NAMESPACE ERASMUS
+    Estos elementos se usan dentro de cada <item> del RSS
+    para añadir metadatos específicos del programa Erasmus+
+    ==========================================================
+  -->
+
+  <!-- erasmus:pais – País de destino del alumno -->
+  <xs:element name="pais" type="erasmus:TipoPais"/>
+
+  <!-- erasmus:ciudad – Ciudad de destino del alumno -->
+  <xs:element name="ciudad" type="erasmus:TipoCiudad"/>
+
+  <!-- erasmus:alumno – Nombre completo del alumno -->
+  <xs:element name="alumno" type="erasmus:TipoNombreAlumno"/>
+
+  <!-- erasmus:ciclo – Ciclo formativo del alumno -->
+  <xs:element name="ciclo" type="erasmus:TipoCiclo"/>
+
+  <!-- erasmus:semana – Número de semana de estancia -->
+  <xs:element name="semana" type="erasmus:TipoSemana"/>
+
+  <!-- erasmus:valoracion – Puntuación de experiencia del 1 al 5 -->
+  <xs:element name="valoracion" type="erasmus:TipoValoracion"/>
+
+</xs:schema>

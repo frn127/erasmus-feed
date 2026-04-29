@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:content="http://purl.org/rss/modules/content/"
+     xmlns:erasmus="http://ies-aljada.edu.es/erasmus/ns/1.0/">
+
+  <channel>
+    <title>Erasmus+ IES Aljada – Feed de Noticias</title>
+    <link>https://ies-aljada.github.io/erasmus-feed</link>
+    <description>Muro de noticias dinámico con las experiencias de los alumnos del IES Aljada en el extranjero a través del programa Erasmus+.</description>
+    <language>es-ES</language>
+    <lastBuildDate>Wed, 29 Apr 2025 08:00:00 +0000</lastBuildDate>
+    <managingEditor>erasmus@ies-aljada.edu.es (Coordinación Erasmus IES Aljada)</managingEditor>
+    <webMaster>admin@ies-aljada.edu.es (Departamento de Informática)</webMaster>
+    <copyright>© 2025 IES Aljada – Programa Erasmus+</copyright>
+    <ttl>60</ttl>
+    <image>
+      <url>https://ies-aljada.github.io/erasmus-feed/src/img/logo.png</url>
+      <title>Erasmus+ IES Aljada</title>
+      <link>https://ies-aljada.github.io/erasmus-feed</link>
+      <width>144</width>
+      <height>144</height>
+    </image>
+
+    <!-- ==================== ÍTEM 1 ==================== -->
+    <item>
+      <title>Primera semana en Berlín: tecnología y burocracia alemana</title>
+      <link>https://ies-aljada.github.io/erasmus-feed/noticias/berlin-semana1</link>
+      <description>Llegué a Berlín el pasado lunes con la maleta llena de nervios y el adaptador de enchufe equivocado. La empresa de prácticas, una startup de ciberseguridad en Mitte, nos recibió con un tour por sus oficinas y una sesión de onboarding en inglés y alemán. Lo más impresionante: todo funciona con precisión suiza, los horarios son sagrados y el café de la máquina es sorprendentemente bueno.</description>
+      <content:encoded><![CDATA[
+        <p>Llegué a Berlín el pasado lunes con la maleta llena de nervios y el adaptador de enchufe equivocado.</p>
+        <p>La empresa de prácticas, una startup de ciberseguridad en <strong>Mitte</strong>, nos recibió con un tour por sus oficinas y una sesión de onboarding en inglés y alemán.</p>
+        <p>Lo más impresionante: todo funciona con precisión suiza, los horarios son sagrados y el café de la máquina es sorprendentemente bueno.</p>
+        <h3>Lo que ya he aprendido</h3>
+        <ul>
+          <li>Cómo usar el S-Bahn sin perderse (casi)</li>
+          <li>Que "bitte" significa por favor Y de nada</li>
+          <li>Configuración de entornos Linux en producción</li>
+        </ul>
+      ]]></content:encoded>
+      <pubDate>Mon, 07 Apr 2025 09:30:00 +0000</pubDate>
+      <author>lucia.martinez@ies-aljada.edu.es (Lucía Martínez)</author>
+      <dc:creator>Lucía Martínez</dc:creator>
+      <category>Alemania</category>
+      <category>Ciberseguridad</category>
+      <erasmus:pais>Alemania</erasmus:pais>
+      <erasmus:ciudad>Berlín</erasmus:ciudad>
+      <erasmus:alumno>Lucía Martínez García</erasmus:alumno>
+      <erasmus:ciclo>ASIR</erasmus:ciclo>
+      <erasmus:semana>1</erasmus:semana>
+      <erasmus:valoracion>5</erasmus:valoracion>
+      <guid isPermaLink="true">https://ies-aljada.github.io/erasmus-feed/noticias/berlin-semana1</guid>
+    </item>
+
+    <!-- ==================== ÍTEM 2 ==================== -->
+    <item>
+      <title>Dublín: desarrollo web entre lluvia y leprechauns</title>
+      <link>https://ies-aljada.github.io/erasmus-feed/noticias/dublin-semana1</link>
+      <description>La empresa donde estoy haciendo las prácticas es una agencia de desarrollo web en el barrio de Silicon Docks, el Silicon Valley irlandés. El primer día me pusieron a revisar código React de un proyecto real. El inglés con acento irlandés tiene su propio ritmo, pero ya empiezo a entenderlo. La ciudad es pequeña, todo se va en bici y los pubs cierran a las 23:30, lo que hace que las noches sean... culturalmente distintas.</description>
+      <content:encoded><![CDATA[
+        <p>La empresa donde estoy haciendo las prácticas es una agencia de desarrollo web en el barrio de <strong>Silicon Docks</strong>, el Silicon Valley irlandés.</p>
+        <p>El primer día me pusieron a revisar código <em>React</em> de un proyecto real. Sin tutoriales, sin red de seguridad.</p>
+        <blockquote>
+          <p>"Welcome to the team. Here's the repo. The sprint ends on Friday." – Mi supervisor, día 1.</p>
+        </blockquote>
+        <p>La ciudad es pequeña, todo se va en bici y los pubs cierran a las 23:30.</p>
+      ]]></content:encoded>
+      <pubDate>Tue, 08 Apr 2025 11:00:00 +0000</pubDate>
+      <author>carlos.riquelme@ies-aljada.edu.es (Carlos Riquelme)</author>
+      <dc:creator>Carlos Riquelme</dc:creator>
+      <category>Irlanda</category>
+      <category>Desarrollo Web</category>
+      <erasmus:pais>Irlanda</erasmus:pais>
+      <erasmus:ciudad>Dublín</erasmus:ciudad>
+      <erasmus:alumno>Carlos Riquelme Pardo</erasmus:alumno>
+      <erasmus:ciclo>DAW</erasmus:ciclo>
+      <erasmus:semana>1</erasmus:semana>
+      <erasmus:valoracion>4</erasmus:valoracion>
+      <guid isPermaLink="true">https://ies-aljada.github.io/erasmus-feed/noticias/dublin-semana1</guid>
+    </item>
+
+    <!-- ==================== ÍTEM 3 ==================== -->
+    <item>
+      <title>Ámsterdam: redes, bicicletas y el mejor stroopwafel de mi vida</title>
+      <link>https://ies-aljada.github.io/erasmus-feed/noticias/amsterdam-semana1</link>
+      <description>Mis prácticas son en una empresa de infraestructura de redes en el corazón de Ámsterdam. El primer día configuramos switches Cisco en un centro de datos real. Aquí la gente habla inglés perfectamente, lo que facilita mucho el trabajo técnico. La ciudad es brutal: canales por todos lados, carriles bici que respetan más que los coches en España, y unos stroopwafels que son adictivos.</description>
+      <content:encoded><![CDATA[
+        <p>Mis prácticas son en una empresa de infraestructura de redes en el corazón de Ámsterdam.</p>
+        <p>El primer día configuramos <strong>switches Cisco</strong> en un centro de datos real. Sin simuladores. Sin Packet Tracer.</p>
+        <p>La ciudad es brutal: canales por todos lados, carriles bici que respetan más que los coches en España, y unos <em>stroopwafels</em> que son adictivos.</p>
+        <h3>Skills adquiridas esta semana</h3>
+        <ul>
+          <li>Configuración de VLANs en entorno real</li>
+          <li>Montaje de rack en CPD profesional</li>
+          <li>Documentación técnica en inglés</li>
+        </ul>
+      ]]></content:encoded>
+      <pubDate>Wed, 09 Apr 2025 14:15:00 +0000</pubDate>
+      <author>sara.navarro@ies-aljada.edu.es (Sara Navarro)</author>
+      <dc:creator>Sara Navarro</dc:creator>
+      <category>Países Bajos</category>
+      <category>Redes</category>
+      <erasmus:pais>Países Bajos</erasmus:pais>
+      <erasmus:ciudad>Ámsterdam</erasmus:ciudad>
+      <erasmus:alumno>Sara Navarro Ruiz</erasmus:alumno>
+      <erasmus:ciclo>ASIR</erasmus:ciclo>
+      <erasmus:semana>1</erasmus:semana>
+      <erasmus:valoracion>5</erasmus:valoracion>
+      <guid isPermaLink="true">https://ies-aljada.github.io/erasmus-feed/noticias/amsterdam-semana1</guid>
+    </item>
+
+    <!-- ==================== ÍTEM 4 ==================== -->
+    <item>
+      <title>Lisboa: el paraíso del full-stack con vista al Tejo</title>
+      <link>https://ies-aljada.github.io/erasmus-feed/noticias/lisboa-semana2</link>
+      <description>Segunda semana en Lisboa y ya me siento como en casa. La empresa me ha asignado un proyecto propio: migrar una API REST de PHP a Node.js. El idioma no es problema (el portugués y el español se entienden bastante bien), la comida es espectacular y los tranvías históricos hacen que ir al trabajo sea una experiencia en sí misma.</description>
+      <content:encoded><![CDATA[
+        <p>Segunda semana en Lisboa y ya me siento como en casa.</p>
+        <p>La empresa me ha asignado un proyecto propio: migrar una <strong>API REST</strong> de PHP a Node.js.</p>
+        <p>El idioma no es problema, la comida es espectacular (las pastéis de nata son inigualables) y los tranvías históricos hacen que ir al trabajo sea una experiencia en sí misma.</p>
+      ]]></content:encoded>
+      <pubDate>Mon, 14 Apr 2025 10:00:00 +0000</pubDate>
+      <author>miguel.sanchez@ies-aljada.edu.es (Miguel Sánchez)</author>
+      <dc:creator>Miguel Sánchez</dc:creator>
+      <category>Portugal</category>
+      <category>Desarrollo Web</category>
+      <erasmus:pais>Portugal</erasmus:pais>
+      <erasmus:ciudad>Lisboa</erasmus:ciudad>
+      <erasmus:alumno>Miguel Sánchez López</erasmus:alumno>
+      <erasmus:ciclo>DAW</erasmus:ciclo>
+      <erasmus:semana>2</erasmus:semana>
+      <erasmus:valoracion>5</erasmus:valoracion>
+      <guid isPermaLink="true">https://ies-aljada.github.io/erasmus-feed/noticias/lisboa-semana2</guid>
+    </item>
+
+    <!-- ==================== ÍTEM 5 ==================== -->
+    <item>
+      <title>Berlín semana 2: mi primer pentest supervisado</title>
+      <link>https://ies-aljada.github.io/erasmus-feed/noticias/berlin-semana2</link>
+      <description>Esta semana participé en un análisis de vulnerabilidades real bajo supervisión de un senior. Usamos Kali Linux, Nmap y Burp Suite sobre un entorno de pruebas controlado. Ver cómo se aplica todo lo aprendido en clase a un escenario profesional es... una sensación que no tiene palabras. El equipo es increíble, muy paciente con los errores y con las preguntas de los becarios.</description>
+      <content:encoded><![CDATA[
+        <p>Esta semana participé en un análisis de vulnerabilidades real bajo supervisión de un <em>senior pentester</em>.</p>
+        <p>Herramientas usadas: <strong>Kali Linux</strong>, <strong>Nmap</strong> y <strong>Burp Suite</strong> sobre un entorno de pruebas controlado.</p>
+        <p>Ver cómo se aplica todo lo aprendido en clase a un escenario profesional es una sensación que no tiene palabras.</p>
+      ]]></content:encoded>
+      <pubDate>Mon, 14 Apr 2025 16:45:00 +0000</pubDate>
+      <author>lucia.martinez@ies-aljada.edu.es (Lucía Martínez)</author>
+      <dc:creator>Lucía Martínez</dc:creator>
+      <category>Alemania</category>
+      <category>Ciberseguridad</category>
+      <erasmus:pais>Alemania</erasmus:pais>
+      <erasmus:ciudad>Berlín</erasmus:ciudad>
+      <erasmus:alumno>Lucía Martínez García</erasmus:alumno>
+      <erasmus:ciclo>ASIR</erasmus:ciclo>
+      <erasmus:semana>2</erasmus:semana>
+      <erasmus:valoracion>5</erasmus:valoracion>
+      <guid isPermaLink="true">https://ies-aljada.github.io/erasmus-feed/noticias/berlin-semana2</guid>
+    </item>
+
+    <!-- ==================== ÍTEM 6 ==================== -->
+    <item>
+      <title>Viena: bases de datos y café con Schlagobers</title>
+      <link>https://ies-aljada.github.io/erasmus-feed/noticias/viena-semana1</link>
+      <description>Viena es una ciudad que impone respeto: los edificios de la Ringstraße parecen sacados de un videojuego de época y los vieneses tienen un protocolo social muy marcado. Mis prácticas son en una empresa de business intelligence donde trabajo con PostgreSQL y Tableau. El ritmo de trabajo es más pausado que en España pero la calidad del output es altísima.</description>
+      <content:encoded><![CDATA[
+        <p>Viena es una ciudad que impone respeto: los edificios de la <em>Ringstraße</em> parecen sacados de un videojuego de época.</p>
+        <p>Mis prácticas son en una empresa de <strong>business intelligence</strong> donde trabajo con PostgreSQL y Tableau.</p>
+        <p>El café vienés (con su <em>Schlagobers</em>, la nata montada) se toma sentado, nunca para llevar. Dicen que eso es civilización.</p>
+      ]]></content:encoded>
+      <pubDate>Thu, 10 Apr 2025 09:00:00 +0000</pubDate>
+      <author>ana.gimenez@ies-aljada.edu.es (Ana Giménez)</author>
+      <dc:creator>Ana Giménez</dc:creator>
+      <category>Austria</category>
+      <category>Bases de Datos</category>
+      <erasmus:pais>Austria</erasmus:pais>
+      <erasmus:ciudad>Viena</erasmus:ciudad>
+      <erasmus:alumno>Ana Giménez Soler</erasmus:alumno>
+      <erasmus:ciclo>DAM</erasmus:ciclo>
+      <erasmus:semana>1</erasmus:semana>
+      <erasmus:valoracion>4</erasmus:valoracion>
+      <guid isPermaLink="true">https://ies-aljada.github.io/erasmus-feed/noticias/viena-semana1</guid>
+    </item>
+
+  </channel>
+</rss>
